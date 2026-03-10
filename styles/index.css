@@ -177,6 +177,14 @@
   color: white;
 }
 
+.hero-scroll:hover {
+  color: #2224c0;
+}
+
+.hero-scroll:focus {
+  color: #5474FD;
+}
+
 .nav-bar {
   background-color: #5474FD;
 }
@@ -207,6 +215,14 @@
 .nav-list a {
   font-size: 14px;
   text-transform: uppercase;
+}
+
+.nav-list a:hover {
+  color: #333333;
+}
+
+.nav-list a:focus {
+  color: #424242;
 }
 
 @media (max-width: 900px) {
