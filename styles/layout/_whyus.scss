@@ -19,5 +19,50 @@
 
 .why-us-content h2 {
     margin-bottom: 50px;
-    
+    font-family: "Aleo", serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 26px;
+}
+
+.why-us-content p {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 1.6px;
+}
+
+.why-us-img {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.why-us-img img:last-child {
+    margin-left: 125px;
+}
+
+.why-us-img img {
+    max-width: 350px;
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .why-us-structure {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .why-us-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .why-us-img {
+        align-items: center;
+    }
+
+    .why-us-img img:last-child {
+        margin-left: 0;
+    }
 }
