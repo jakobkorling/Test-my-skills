@@ -1,3 +1,64 @@
+.container {
+  width: 100vw;
+  margin: 0 auto;
+}
+
+.hero {
+  background-image: url("../../images/background1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.hero-title {
+  margin-bottom: 2px;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 48px;
+  font-weight: bold;
+  letter-spacing: 4.8px;
+}
+
+.hero-text {
+  margin-bottom: 50px;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 6.8px;
+}
+
+.hero-form {
+  display: flex;
+  max-width: 650px;
+  margin: 0 auto 80px;
+}
+
+.hero-form-input {
+  width: 503px;
+  height: 63px;
+  border: none;
+  text-align: center;
+  color: #999999;
+}
+
+.hero-button {
+  width: 150px;
+  height: 63px;
+  border: 1px solid white;
+  background-color: #5474FD;
+  text-transform: uppercase;
+}
+
 *,
 *::before,
 *::after {
