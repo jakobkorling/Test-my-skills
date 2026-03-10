@@ -56,6 +56,50 @@
   justify-content: flex-end;
 }
 
+.footer {
+  padding: 120px 0 50px;
+  background-color: #232323;
+  text-align: center;
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 3.3px;
+  text-transform: uppercase;
+}
+
+.footer-text {
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 1.6;
+}
+
+.social-media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-some:hover {
+  color: #5474fd;
+}
+
+.linkedin {
+  color: #5474fd;
+}
+
+.linkedin:hover {
+  color: white;
+}
+
 .hero {
   background-image: url("../../images/background1.png");
   background-size: cover;
@@ -102,10 +146,6 @@
   border: none;
   text-align: center;
   color: #999999;
-}
-
-.hero-form-input:focus {
-  outline: none;
 }
 
 .hero-button {
@@ -408,4 +448,12 @@ ul {
 
 .button:active {
   transform: translateY(1px);
+}
+
+.button:focus {
+  outline: 2px solid #5474FD;
+}
+
+.hero-form:focus-within {
+  outline: 2px solid #5474FD;
 }/*# sourceMappingURL=index.css.map */
