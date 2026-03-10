@@ -1,0 +1,20 @@
+.tourist {
+    padding: 120px 0 200px;
+    background-image: url(../../images/bakground5.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.tourist-title {
+    margin-top: 0;
+    margin-bottom: 90px;
+    text-align: center;
+    font-family: "Aleo", serif;
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.tourist-card {
+    display: flex;
+}

@@ -1,0 +1,52 @@
+.destination {
+    padding: 230px 0 100px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.destination-left {
+    background-image: url("../../images/background3.png")
+}
+
+.destination-right {
+    background-image: url("../../images/background4.png")
+}
+
+.destination-card {
+    max-width: 543px;
+    padding: 50px 30px;
+    background-color: #232323;
+    opacity: 0.9;
+}
+
+.destination-location {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+}
+
+.destination-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.destination-text {
+    margin-top: 0;
+    margin-bottom: 45px;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.destination-right .container {
+    display: flex;
+    justify-content: flex-end;
+}
